@@ -1,2 +1,2 @@
-# Note
+## Note
 > Việc lập hóa đơn được thực hiện dựa trên kế hoạch định giá đã lên lịch của khách hàng. Hóa đơn hiển thị tổng chi tiêu của khách hàng, với thông tin chi tiết về các dịch vụ họ sẽ thanh toán và mức sử dụng mà họ đã tiêu thụ.
